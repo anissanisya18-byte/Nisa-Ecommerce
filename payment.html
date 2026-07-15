@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran - NisaTech Store</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-teal-600 text-white p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+
+        <h1 class="text-2xl font-bold">
+            NisaTech Store
+        </h1>
+
+        <div class="space-x-6">
+            <a href="index.html" class="hover:text-yellow-300">Home</a>
+            <a href="products.html" class="hover:text-yellow-300">Produk</a>
+            <a href="cart.html" class="hover:text-yellow-300">Keranjang</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Isi -->
+<div class="max-w-3xl mx-auto bg-white shadow-lg rounded-xl p-8 mt-10">
+
+    <h2 class="text-3xl font-bold text-center mb-8">
+        Pembayaran
+    </h2>
+
+    <div class="bg-gray-100 rounded-lg p-5 mb-6">
+
+        <h3 class="text-xl font-semibold mb-3">
+            Total Pembayaran
+        </h3>
+
+        <p id="totalBayar"
+           class="text-3xl font-bold text-teal-600">
+            Rp0
+        </p>
+
+    </div>
+
+    <div class="mb-6">
+
+        <label class="block font-semibold mb-2">
+            Metode Pembayaran
+        </label>
+
+        <select id="metode"
+            class="w-full border rounded-lg p-3">
+
+            <option>Transfer Bank BCA</option>
+            <option>Transfer Bank BRI</option>
+            <option>Transfer Bank Mandiri</option>
+            <option>QRIS</option>
+            <option>DANA</option>
+            <option>OVO</option>
+            <option>GoPay</option>
+            <option>COD (Bayar di Tempat)</option>
+
+        </select>
+
+    </div>
+
+    <button
+        onclick="bayar()"
+        class="w-full bg-teal-600 hover:bg-teal-700 text-white py-3 rounded-lg text-lg">
+
+        Bayar Sekarang
+
+    </button>
+
+</div>
+
+<footer class="bg-gray-800 text-white text-center py-4 mt-10">
+    © 2026 NisaTech Store | All Rights Reserved
+</footer>
+
+<script src="js/script.js"></script>
+
+<script>
+
+let total = hitungTotal();
+
+document.getElementById("totalBayar").innerHTML =
+formatRupiah(total);
+
+function bayar(){
+
+    alert(
+"Pembayaran berhasil!\n\nTerima kasih telah berbelanja di NisaTech Store."
+    );
+
+    localStorage.removeItem("cart");
+
+    window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>

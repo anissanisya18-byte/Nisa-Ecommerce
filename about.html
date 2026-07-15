@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokoKita - Demo Pembayaran</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+  <div class="max-w-6xl mx-auto p-6">
+    <h1 class="text-3xl font-bold mb-8 text-center">Demo Sistem Pembayaran Online</h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Product Card -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <img src="https://picsum.photos/id/20/400/300" class="w-full h-48 object-cover rounded-xl">
+        <h3 class="font-semibold mt-4">Laptop ASUS VivoBook</h3>
+        <p class="text-2xl font-bold text-teal-600">Rp 8.999.000</p>
+        <button onclick="addToCart(1)" 
+                class="mt-4 w-full bg-teal-600 hover:bg-teal-700 text-white py-3 rounded-xl font-medium">
+          Tambah ke Keranjang
+        </button>
+      </div>
+      <!-- Tambahkan product lain sesuai kebutuhan -->
+    </div>
+  </div>
+
+  <script>
+    function addToCart(id) {
+      alert("Produk ditambahkan ke keranjang! (Demo)");
+      window.location.href = 'cart.html';
+    }
+  </script>
+</body>
+</html>

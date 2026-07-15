@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - NisaTech Store</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-teal-600 text-white p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">NisaTech Store</h1>
+
+        <div class="space-x-6">
+            <a href="index.html" class="hover:text-yellow-300">Home</a>
+            <a href="products.html" class="text-yellow-300 font-semibold">Produk</a>
+            <a href="about.html" class="hover:text-yellow-300">About</a>
+            <a href="contact.html" class="hover:text-yellow-300">Contact</a>
+            <a href="cart.html" class="hover:text-yellow-300">Keranjang</a>
+        </div>
+    </div>
+</nav>
+
+<div class="max-w-6xl mx-auto py-8">
+
+    <h2 class="text-3xl font-bold text-center mb-8">
+        Daftar Produk
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Produk 1 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/20/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Laptop ASUS">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Laptop ASUS VivoBook
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp8.999.000
+            </p>
+
+            <button
+                onclick="addToCart('Laptop ASUS VivoBook',8999000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/1/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Samsung Galaxy">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Samsung Galaxy A56
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp5.499.000
+            </p>
+
+            <button
+                onclick="addToCart('Samsung Galaxy A56',5499000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/30/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Gaming Headset">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Gaming Headset
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp799.000
+            </p>
+
+            <button
+                onclick="addToCart('Gaming Headset',799000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+                <!-- Produk 4 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/60/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Mechanical Keyboard">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Mechanical Keyboard
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp950.000
+            </p>
+
+            <button
+                onclick="addToCart('Mechanical Keyboard',950000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/180/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Gaming Mouse">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Gaming Mouse
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp350.000
+            </p>
+
+            <button
+                onclick="addToCart('Gaming Mouse',350000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="bg-white rounded-xl shadow-lg p-5">
+
+            <img src="https://picsum.photos/id/250/400/300"
+                class="w-full h-52 object-cover rounded-lg"
+                alt="Monitor LG">
+
+            <h3 class="text-xl font-semibold mt-4">
+                Monitor LG 24 Inch
+            </h3>
+
+            <p class="text-teal-600 font-bold text-xl mt-2">
+                Rp2.399.000
+            </p>
+
+            <button
+                onclick="addToCart('Monitor LG 24 Inch',2399000)"
+                class="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg">
+                Tambah ke Keranjang
+            </button>
+
+            <a href="detail.html"
+                class="block text-center mt-3 border border-teal-600 text-teal-600 py-2 rounded-lg hover:bg-teal-600 hover:text-white">
+                Lihat Detail
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white text-center py-4 mt-10">
+    © 2026 NisaTech Store | All Rights Reserved
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
