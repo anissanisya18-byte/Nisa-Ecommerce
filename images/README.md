@@ -52,4 +52,4 @@ https://anissanisya18-byte.github.io/Nisa-Ecommerce/
 ## Pengembang
 Nama : Nisa
 
-Program Studi : Bisnis
+Program Studi : Adminisrasi Bisnis
