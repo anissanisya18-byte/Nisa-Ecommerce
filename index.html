@@ -1,131 +1,101 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nisa E-Commerce</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nisa E-Commerce</title>
 
-    <script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
 
-    <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 
-<body class="bg-gray-100">
+<header class="navbar">
 
-<header class="bg-blue-700 text-white p-5 shadow">
-    <div class="max-w-6xl mx-auto flex justify-between items-center">
-        <h1 class="text-3xl font-bold">Nisa E-Commerce</h1>
-
-        <nav class="space-x-5">
-            <a href="index.html" class="hover:text-yellow-300">Home</a>
-            <a href="products.html" class="hover:text-yellow-300">Produk</a>
-            <a href="about.html" class="hover:text-yellow-300">Tentang</a>
-            <a href="contact.html" class="hover:text-yellow-300">Kontak</a>
-            <a href="cart.html" class="hover:text-yellow-300">Keranjang</a>
-        </nav>
+    <div class="logo">
+        Nisa E-Commerce
     </div>
+
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+        <li><a href="cart.html">Keranjang</a></li>
+    </ul>
+
 </header>
 
-<section class="bg-white py-16">
-    <div class="max-w-6xl mx-auto text-center">
+<section class="hero">
 
-        <h2 class="text-5xl font-bold mb-4">
-            Selamat Datang di Nisa E-Commerce
-        </h2>
+<div>
 
-        <p class="text-gray-600 text-lg">
-            Temukan berbagai produk elektronik berkualitas dengan harga terbaik.
-        </p>
+<h1>Selamat Datang</h1>
 
-    </div>
-</section>
+<p>Toko Elektronik Terlengkap dan Terpercaya</p>
 
-<section class="py-12">
+<a href="products.html" class="btn">Belanja Sekarang</a>
 
-    <h2 class="text-3xl font-bold text-center mb-10">
-        Produk Unggulan
-    </h2>
-
-    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
-
-        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-
-            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
-            class="w-full h-64 object-cover">
-
-            <div class="p-5">
-
-                <h3 class="text-xl font-bold">
-                    Laptop ASUS
-                </h3>
-
-                <p class="text-blue-700 font-bold my-3">
-                    Rp 8.500.000
-                </p>
-
-                <button onclick="window.location.href='cart.html'"
-                class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-900 w-full">
-                    Masukkan ke Keranjang
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-
-            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
-            class="w-full h-64 object-cover">
-
-            <div class="p-5">
-
-                <h3 class="text-xl font-bold">
-                    Samsung Galaxy A56
-                </h3>
-
-                <p class="text-blue-700 font-bold my-3">
-                    Rp 5.499.000
-                </p>
-
-                <button onclick="window.location.href='cart.html'"
-                class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-900 w-full">
-                    Masukkan ke Keranjang
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
-            class="w-full h-64 object-cover">
-
-            <div class="p-5">
-
-                <h3 class="text-xl font-bold">
-                    Gaming Headset
-                </h3>
-
-                <p class="text-blue-700 font-bold my-3">
-                    Rp 799.000
-                </p>
-
-                <button onclick="window.location.href='cart.html'"
-                class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-900 w-full">
-                    Masukkan ke Keranjang
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
-<footer class="bg-blue-700 text-white text-center py-6 mt-10">
-    <p>&copy; 2026 Nisa E-Commerce | Dibuat oleh Anisa Nisya</p>
+<section class="featured">
+
+<h2>Produk Unggulan</h2>
+
+<div class="product-container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500">
+
+<h3>Laptop ASUS</h3>
+
+<p>Rp 8.500.000</p>
+
+<button onclick="location.href='cart.html'">
+Masukkan ke Keranjang
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500">
+
+<h3>Samsung Galaxy A56</h3>
+
+<p>Rp 5.499.000</p>
+
+<button onclick="location.href='cart.html'">
+Masukkan ke Keranjang
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500">
+
+<h3>Gaming Headset</h3>
+
+<p>Rp 799.000</p>
+
+<button onclick="location.href='cart.html'">
+Masukkan ke Keranjang
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Nisa E-Commerce</p>
+
 </footer>
 
 <script src="js/script.js"></script>
